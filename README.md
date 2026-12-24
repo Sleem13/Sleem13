@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" width="100%" alt="Mohamed Seliem: data analyst, healthcare and applied AI">
+<img src="./assets/profile-banner.svg" width="100%" alt="Mohamed Seliem, data analyst and physical therapist">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sleemisme-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sleemisme)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-0D9488?style=for-the-badge&logo=githubpages&logoColor=white)](https://sleem13.github.io/Portfolio/)
